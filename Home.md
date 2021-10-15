@@ -23,8 +23,9 @@ This is our agile project, our group is (no.22)
 |AYIGU|CEO|Leader|H|H|Coordinating company affairs and planning the company's future development|Daily Wechat message|
 |CIBA|Accountant|Financial Auditor|H|L|Reasonably arrange company expenses and income|Weekly via email|
 
-# Meeting reports
+# Meeting report
 
-#Gantt chart
+# Gantt chart
+[Gantt chart](https://we.tl/t-eLhSOjgwys)
 
 
