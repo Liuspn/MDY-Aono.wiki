@@ -18,10 +18,18 @@ This is our agile project, our group is (no.22)
 
 [literation1](https://we.tl/t-ZvA54iDo4u)
 
-## Stakeholder register
+##b Stakeholder register
 
 |Name| Title|Role | Power|Interest|Requirement|Communication|
 |--|--|--|--|--|--|--|
 |SHAKEIT|Senior Developer|Medical Product Developer|L|H|In the case of sufficient funds and raw materials, a special drug will be developed within half a year|Weekly via email|
 |AYIGU|CEO|Leader|H|H|Coordinating company affairs and planning the company's future development|Daily Wechat message|
 |CIBA|Accountant|Financial Auditor|H|L|Reasonably arrange company expenses and income|Weekly via email|
+
+##c
+
+##d
+[d](https://we.tl/t-sXuvLnBx3n)
+
+
+
