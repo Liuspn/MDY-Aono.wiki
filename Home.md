@@ -28,4 +28,6 @@ This is our agile project, our group is (no.22)
 # Gantt chart
 [Gantt chart](https://we.tl/t-eLhSOjgwys)
 
+[literation2](https://we.tl/t-us9FC8NyWy)
 
+https://we.tl/t-XUcVtJEFHb
